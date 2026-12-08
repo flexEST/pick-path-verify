@@ -1,0 +1,20 @@
+# Warehouse travel distances, measured in metres. Each row is a one-way aisle.
+aisle pack cross 8
+aisle cross rackA 6
+aisle rackA north 12
+aisle cross north 18
+aisle north rackB 7
+aisle rackA rackB 10
+aisle rackB pack 20
+node cage
+# Required picking order.
+pick rackA
+pick rackB
+pick cage
+# The picker took the northern detour instead of the open cross aisle.
+walk pack
+walk cross
+walk rackA
+walk north
+walk rackB
+walk pack
